@@ -209,3 +209,5 @@ bonikbarta.com##.m-0.p-0.bg-black\/50.w-dvw.h-dvh.fixed
 www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100 > div:nth-of-type(1)
 www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100
 www.banglatribune.com##.walton-image.imgdisplayfix
+www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100 > div:nth-of-type(1)
+www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100
