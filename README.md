@@ -10,12 +10,10 @@ A human-curated adblock filter list targeting persistent first-party and regiona
    ```text
    https://raw.githubusercontent.com/smbd-az/bd-adblock/main/bd-adblock.txt
 
->⠀
->⠀
+>
 > Please let me know if you experience any issues.
 >
 > I welcome any ideas or suggestions you may have.
 >
 > Thank you for visiting, and best wishes.
->⠀
->⠀
+>
