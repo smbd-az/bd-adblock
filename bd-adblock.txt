@@ -1,0 +1,200 @@
+! Title: My Bangladesh Adblock List 
+www.bonikbarta.com##[src*="https\:\/\/static\.bonikbarta\.com\/original_images\/pubaliBankCreditCard-590X70_e\.gif"]
+www.bonikbarta.com###pin1-mainBottom-01 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+www.bonikbarta.com###pin1-right1-01 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+www.bonikbarta.com###today-left1 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+www.bonikbarta.com##[src*="https\:\/\/static\.bonikbarta\.com\/original_images\/590X70\.jpg"]
+www.ittefaq.com.bd##[src*="https\:\/\/cdn\.ittefaqbd\.com\/contents\/uploads\/media\/2026\/09\/06\/2fe7089afc53a29c3b5b776e5ab27361-6a9c83287c4a9\.jpg"]
+www.dailywaadaa.com##.banner-desktop
+www.ittefaq.com.bd##.aligncenter.mobiledesktopAnchorContainer
+www.krikya11.me##div.v-window-item:nth-of-type(3) > .v-image.v-responsive.v-carousel__item.theme--light > .v-responsive__content > .desktop-banner
+www.krikya11.me##div.v-window-item:nth-of-type(5) > .v-image.v-responsive.v-carousel__item.theme--light > .v-responsive__content > .desktop-banner
+www.krikya11.me##div.v-window-item:nth-of-type(6) > .v-image.v-responsive.v-carousel__item.theme--light > .v-responsive__content > .desktop-banner
+www.krikya11.me##.v-window-item.v-window-x-transition-enter-active.v-window-x-transition-enter-to > .v-image.v-responsive.v-carousel__item.theme--light > .v-responsive__content > .desktop-banner
+www.krikya11.me##div.v-window-item:nth-of-type(2) > .v-image.v-responsive.v-carousel__item.theme--light > .v-responsive__content > .desktop-banner
+www.krikya11.me##div.v-window-item:nth-of-type(4) > .v-image.v-responsive.v-carousel__item.theme--light > .v-responsive__content > .desktop-banner
+www.krikya11.me##div.v-window-item:nth-of-type(7) > .v-image.v-responsive.v-carousel__item.theme--light > .v-responsive__content > .desktop-banner
+www.krikya11.me##div.v-window-item:nth-of-type(1) > .v-image.v-responsive.v-carousel__item.theme--light > .v-responsive__content > .desktop-banner
+www.krikya11.me##.referral_img
+www.kalerkantho.com##div.ads.ads-90.my-4.pb-2.bg-light.isDesktop:nth-of-type(2)
+www.kalerkantho.com##.col-12.mt-4.mt-xl-0 > .ads.ads-250.bg-light.isDesktop
+www.kalerkantho.com##.col-12.border-xl-start > .ads.ads-250.bg-light.isDesktop
+www.kalerkantho.com##div.ads.ads-90.my-4.pb-2.bg-light.isDesktop:nth-of-type(7)
+www.kalerkantho.com##.row.QHARAa_highlightMore > div.col-12:nth-of-type(2) > .ads.ads-250.bg-light.isDesktop
+www.kalerkantho.com##div.ads.ads-90.my-4.pb-2.bg-light.isDesktop:nth-of-type(10)
+www.kalerkantho.com##.ads.ads-250.bg-light.mt-4.isDesktop
+www.kalerkantho.com##div.ads.ads-90.my-4.pb-2.bg-light.isDesktop:nth-of-type(14)
+www.kalerkantho.com##.ads.ads-250.mb-3.bg-light.isDesktop
+www.kalerkantho.com##.body-top-ad.bg-light.isDesktop.py-0.py-xl-1
+dailyinqilab.com##[src*="https\:\/\/reachableads-av\.s3\.ap-southeast-1\.amazonaws\.com\/ssp\/inqilab\.html"]
+dailyinqilab.com##[src*="https\:\/\/dailyinqilab\.com\/mediaStorage\/content\/images\/2026August\/1200-20260803130915\.gif"]
+dailyinqilab.com##[src*="https\:\/\/dailyinqilab\.com\/mediaStorage\/content\/images\/2025September\/ashiyanlr-20250903110842\.gif"]
+dailyinqilab.com##.adserve-slot > iframe
+dailyinqilab.com##div.d-sm-block.my-3:nth-of-type(4) > .d-flex.justify-content-center
+www.mzamin.com##.relative.w-full.max-w-\[970px\].h-\[90px\]
+www.mzamin.com##.container.mx-auto.flex.justify-center.items-center.h-\[90px\]
+dailynayadiganta.com##.election-right.mt-lg-5.mt-md-4.mt-3.pt-lg-3 > [href*="https\:\/\/sonysmart\.com\.bd\/"] > .img-fluid
+dailynayadiganta.com##.img-fluid.sports-ad
+dailynayadiganta.com##.home-ad-overlay
+odhikar.news##[src*="https\:\/\/odhikar\.news\/wp-content\/uploads\/2026\/02\/su-admission-1\.gif"]
+odhikar.news##[src*="https\:\/\/i\.postimg\.cc\/K8zsF5fT\/Niet-Desktop\.gif"]
+odhikar.news##.elementor-element.elementor-element-36cbe65.elementor-widget.elementor-widget-smartmag-codes > .elementor-widget-container > .a-wrap > [href*="https\:\/\/jachai\.com"] > [src*="https\:\/\/odhikar\.news\/wp-content\/uploads\/2026\/01\/jachai-1024x1024\.jpg"]
+odhikar.news##[src*="https\:\/\/web\.archive\.org\/web\/20240606173408im_\/https\:\/\/odhikar\.tv\/wp-content\/uploads\/2022\/03\/ew\.jpg"]
+www.alokitobangladesh.com##[src*="\/templates\/desktop-v1\/images\/Fridge-Aktai-Walton_300-x-250\.jpeg"]
+www.alokitobangladesh.com##[src*="\/templates\/desktop-v1\/images\/space-ad\.png"]
+www.alokitobangladesh.com##[src*="\/templates\/desktop-v1\/images\/ad_biggapon\.jpg"]
+www.alokitobangladesh.com##[src*="\/templates\/desktop-v1\/images\/ahsania_poritekto\.jpg"]
+www.alokitobangladesh.com##[src*="\/templates\/desktop-v1\/images\/jakat\.jpg"]
+www.protidinersangbad.com##[href*="https\:\/\/www\.protidinersangbad\.com\/ad-page\/srl"] > .img-fluid
+www.protidinersangbad.com##div.my-3:nth-of-type(1) > .img-fluid
+www.protidinersangbad.com##[href*="https\:\/\/www\.protidinersangbad\.com\/templates\/web-v1\/images\/ads\/bsccl3\.xlsx"] > .img-fluid.border
+www.protidinersangbad.com##[href*="https\:\/\/www\.shwapno\.com\/"] > .img-fluid.border
+sangbad.net##.insaafHospital
+sangbad.net##section.pb-3:nth-of-type(6) > .container > .row > div.col-md-3:nth-of-type(3) > .img-fluid.w-100
+sangbad.net##section.pb-3:nth-of-type(6) > .container > .row > .col-md-6 > .img-fluid.w-100
+sangbad.net##section.pb-3:nth-of-type(6) > .container > .row > div.col-md-3:nth-of-type(1) > .img-fluid.w-100
+kholakagojbd.com##[src*="https\:\/\/kholakagojbd\.com\/ad\/NilSagorGroup-L\.gif"]
+kholakagojbd.com##[src*="https\:\/\/www\.kholakagojbd\.com\/ad\/Nilsagor-Group\.jpg"]
+kholakagojbd.com##[src*="https\:\/\/www\.kholakagojbd\.com\/ad\/left-banner\.gif"]
+www.dailyvorerpata.com##[src*="https\:\/\/www\.dailyvorerpata\.com\/ad\/BDLPG-250x60\.jpg"]
+www.dailyvorerpata.com##[src*="https\:\/\/www\.dailyvorerpata\.com\/ad\/brunai\.gif"]
+www.shomoyeralo.com##[src*="https\:\/\/www\.shomoyeralo\.com\/ad\/1789454650\.jpeg"]
+www.shomoyeralo.com##[src*="https\:\/\/www\.shomoyeralo\.com\/ad\/1793535438\.jpg"]
+www.ajkalerkhobor.net##div.container:nth-of-type(9) > div.col-lg-3.col-md-3.col-sm-3.col-xs-12:nth-of-type(3) > div:nth-of-type(1) > [href*="https\:\/\/www\.dbg\.com\.bd"] > [src*="http\:\/\/ajkalerkhobor\.net\/ad\/1751436238\.gif"]
+www.ajkalerkhobor.net##[src*="http\:\/\/ajkalerkhobor\.net\/ad\/1787481455\.jpg"]
+www.ajkalerkhobor.net##[src*="http\:\/\/ajkalerkhobor\.net\/ad\/1794528607\.jpg"]
+www.jagonews24.com##.relative.w-full.h-full.max-w-7xl.mx-auto.flex.justify-center.items-center
+www.jagonews24.com##.fixed.-bottom-1.left-0.w-full.h-\[62px\].md\:h-\[100px\].z-\[100\].border-t.shadow-\[0_-10px_20px_-5px_rgba\(0\,0\,0\,0\.15\)\].animate-in.slide-in-from-bottom-full.duration-500.overflow-hidden
+www.jagonews24.com##.hidden.md\:block.lead-ad-banner.mt-auto > .w-\[300px\].h-\[250px\].select-none
+www.jagonews24.com##.w-\[300px\].h-\[250px\].lg\:w-\[970px\].lg\:h-\[250px\].select-none
+www.jagonews24.com##.py-2.section-fade-in > div.flex.justify-center.py-4:nth-of-type(2) > .w-\[320px\].h-\[100px\].lg\:w-\[728px\].lg\:h-\[90px\].select-none
+www.jagonews24.com##.hidden.md\:flex.justify-center.lead-ad-banner.mt-auto > .w-\[320px\].h-\[100px\].lg\:w-\[728px\].lg\:h-\[90px\].select-none
+www.jagonews24.com##div.hidden.md\:block.lead-ad-banner:nth-of-type(1) > .w-\[300px\].h-\[250px\].select-none
+www.dhakapost.com##.h-full.w-full.bg-gray-200.dark\:bg-gray-800.rounded-sm.flex.flex-col.items-center.justify-center
+www.dhakapost.com##.home-right-a.h-\[250px\].w-\[300px\]
+www.dhakapost.com##.absolute.inset-0.flex.items-center.justify-center.animate-pulse
+www.dhakapost.com##.common-header-ad.h-\[100px\].lg\:h-\[90px\].overflow-hidden.w-\[320px\].lg\:w-\[970px\].flex.justify-center.bg-gray-50.dark\:bg-gray-900\/10.relative
+www.dhakapost.com##.home-country-top.min-h-\[250px\].lg\:min-h-\[90px\].w-\[300px\].lg\:w-\[970px\].flex.justify-center
+www.dhakapost.com##.home-national-top.min-h-\[250px\].lg\:min-h-\[90px\].w-\[300px\].lg\:w-\[970px\].flex.justify-center
+www.dhakapost.com##.home-international-top.min-h-\[250px\].lg\:min-h-\[90px\].w-\[300px\].lg\:w-\[970px\].flex.justify-center
+www.dhakapost.com##.home-entertainment-top.min-h-\[250px\].lg\:min-h-\[90px\].w-\[300px\].lg\:w-\[970px\].flex.justify-center
+www.banglanews24.com##.body-top-ad-area-desktop.isDesktop
+www.bd-journal.com##[src*="\/9j\/4AAQSkZJRgABAQAAAQABAAD\/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAA"]
+www.bd-journal.com##[src*="https\:\/\/www\.bd-journal\.com\/temp\/news\/photo-1712907683\.gif"]
+www.bd-journal.com##[src*="https\:\/\/www\.bd-journal\.com\/assets\/gallery\/Ads\/emergancy13-11-17\.gif"]
+www.dhakatimes24.com##section.px-2.my-3.clearfix:nth-of-type(4) > .my-2.text-center > .img-fluid.w-100
+www.risingbd.com##header > .container.hidden-print > .MarginTop30 > .row > .col-sm-12
+daily-bangladesh.com##.commonAdd.mb-3.text-center > .img-fluid.w-100
+daily-bangladesh.com##.slide.slide-3
+daily-bangladesh.com##.slide.slide-2
+daily-bangladesh.com##.slide.slide-1
+daily-bangladesh.com##.emm-lb-wrapper
+daily-bangladesh.com##.DHomeAdd970X90.d-flex.justify-content-center.mt-4.mb-0.mobile-content-none > .img-fluid
+daily-bangladesh.com##[href*="http\:\/\/www\.sonalibank\.com\.bd\/"] > .img-fluid.w-100
+daily-bangladesh.com##main > div.container:nth-of-type(1) > .row > .col-12 > .DHomeAdd970X90.d-flex.justify-content-center.mt-4.mb-4.mobile-content-none > .img-fluid
+daily-bangladesh.com##.img-100.img-fluid
+daily-bangladesh.com##main > div.container:nth-of-type(2) > .row > .col-12 > .DHomeAdd970X90.d-flex.justify-content-center.mt-4.mb-4.mobile-content-none > .img-fluid
+daily-bangladesh.com##div.container:nth-of-type(3) > .row > .col-12 > .DHomeAdd970X90.d-flex.justify-content-center.mt-4.mb-4.mobile-content-none > .img-fluid
+daily-bangladesh.com##div.container:nth-of-type(4) > .row > .col-12 > .DHomeAdd970X90.d-flex.justify-content-center.mt-4.mb-4.mobile-content-none > .img-fluid
+daily-bangladesh.com##.commonAdd.d-none.d-md-block.mb-4 > .img-fluid
+daily-bangladesh.com##div.container:nth-of-type(5) > .row > .col-12 > .DHomeAdd970X90.d-flex.justify-content-center.mt-4.mb-4.mobile-content-none > .img-fluid
+daily-bangladesh.com##div.container:nth-of-type(5) > .row > .col-12
+daily-bangladesh.com##div.container:nth-of-type(6) > .row > .col-12 > .DHomeAdd970X90.d-flex.justify-content-center.mt-4.mb-4.mobile-content-none > .img-fluid
+daily-bangladesh.com##div.container:nth-of-type(6) > .row > .col-12
+daily-bangladesh.com##div.container:nth-of-type(7) > .row > .col-12 > .DHomeAdd970X90.d-flex.justify-content-center.mt-4.mb-4.mobile-content-none > .img-fluid
+daily-bangladesh.com##div.container:nth-of-type(7) > .row > .col-12
+daily-bangladesh.com##div.container:nth-of-type(8) > .row > .col-12 > .DHomeAdd970X90.d-flex.justify-content-center.mt-4.mb-4.mobile-content-none > .img-fluid
+daily-bangladesh.com##div.container:nth-of-type(9) > .row > .col-12 > .DHomeAdd970X90.d-flex.justify-content-center.mt-4.mb-4.mobile-content-none > .img-fluid
+dmpnews.org##[href*="https\:\/\/www\.bkash\.com\/"] > .disappear
+dmpnews.org##.alignnone.size-medium.wp-image-292347.disappear
+dmpnews.org##.widget.widget_block
+sarabangla.net##div.w3-center:nth-of-type(5) > .w3-tiny
+sarabangla.net##div.w3-center:nth-of-type(10) > .w3-tiny
+www.bbarta24.net##[src*="https\:\/\/www\.bbarta24\.net\/templates\/bbarta\/images\/swe\.webp"]
+www.bbarta24.net##[href*="https\:\/\/www\.shwapno\.com\/"] > .img-responsive
+www.bbarta24.net##[src*="https\:\/\/www\.bbarta24\.net\/templates\/bbarta\/images\/jb-Logo\.gif"]
+www.bbarta24.net##[href*="https\:\/\/docs\.google\.com\/forms\/d\/e\/1FAIpQLSelHGBfmYjGa3dxo-7Nwh758xOrvCQC8QFJFI84BpofAw5PBw\/viewform"] > .img-responsive
+www.bbarta24.net##div.row:nth-of-type(3) > div.col-md-3.col-sm-3:nth-of-type(2) > div
+www.bbarta24.net##[href*="http\:\/\/www\.adust\.edu\.bd\/"] > .img-responsive
+www.bbarta24.net##[src*="https\:\/\/www\.bbarta24\.net\/templates\/bbarta\/images\/lonka-bangla\.gif"]
+www.bbarta24.net##[src*="https\:\/\/www\.bbarta24\.net\/templates\/bbarta\/images\/dipanpur\.gif"]
+www.bbarta24.net##div.row:nth-of-type(16) > div.col-md-3.col-sm-3:nth-of-type(1) > [href*="http\:\/\/www\.icb\.gov\.bd\/zindex\.php"] > .img-responsive
+www.bbarta24.net##div.row:nth-of-type(16) > div.col-md-3.col-sm-3:nth-of-type(2) > [href*="http\:\/\/www\.icb\.gov\.bd\/zindex\.php"] > .img-responsive
+www.bbarta24.net##[src*="https\:\/\/www\.bbarta24\.net\/templates\/bbarta\/images\/sakhawatNew\.gif"]
+www.bbarta24.net##[src*="https\:\/\/www\.bbarta24\.net\/templates\/bbarta\/images\/icblNew\.gif"]
+www.bbarta24.net##[href*="http\:\/\/www\.sonalibank\.com\.bd\/"] > .img-responsive
+www.bbarta24.net##[src*="https\:\/\/www\.bbarta24\.net\/templates\/bbarta\/images\/ificBank\.gif"]
+www.bbarta24.net##div.row:nth-of-type(23) > div.col-md-4.col-sm-4:nth-of-type(3) > div > [href*="http\:\/\/www\.mblbd\.com\/"] > .img-responsive
+www.bbarta24.net##div.row:nth-of-type(23) > div.col-md-4.col-sm-4:nth-of-type(2)
+www.bbarta24.net##[href*="http\:\/\/www\.icb\.org\.bd\/zindex\.php"] > .img-responsive
+www.bbarta24.net##[src*="https\:\/\/www\.bbarta24\.net\/templates\/bbarta\/images\/rupali-Bank\.gif"]
+www.bbarta24.net##[src*="https\:\/\/www\.bbarta24\.net\/templates\/bbarta\/images\/ibbl\.gif"]
+www.bbarta24.net##[src*="https\:\/\/www\.bbarta24\.net\/templates\/bbarta\/images\/300-x-80\(05-16\)\.jpg"]
+www.bbarta24.net##div.row:nth-of-type(37) > div.col-md-3.col-sm-3:nth-of-type(1) > div > [href*="http\:\/\/www\.mblbd\.com\/"] > .img-responsive
+www.bbarta24.net##[href*="http\:\/\/www\.bankasia-bd\.com\/"] > .img-responsive
+www.bbarta24.net##[href*="\/investMent_big\.jpg"] > .img-responsive
+www.bbarta24.net##div.row:nth-of-type(37) > div.col-md-3.col-sm-3:nth-of-type(4) > div > .img-responsive
+www.dainikshiksha.com##[src*="https\:\/\/files\.dainikshiksha\.com\/179931\/MFI-\(1\)-\(1\)\.gif"]
+www.dainikshiksha.com##[src*="https\:\/\/files\.dainikshiksha\.com\/generated\/ads-resized\/124\.png"]
+www.dainikshiksha.com##[src*="https\:\/\/files\.dainikshiksha\.com\/193324\/ssc-dakhil-\(300X250\)-19-11-2026\.gif"]
+www.dainikshiksha.com##[src*="https\:\/\/files\.dainikshiksha\.com\/generated\/ads-resized\/130\.jpg"]
+www.dainikshiksha.com###hsbs-c
+www.dainikshiksha.com##[src*="https\:\/\/files\.dainikshiksha\.com\/186481\/international-standard-university\.gif"]
+www.dainikshiksha.com##[src*="https\:\/\/files\.dainikshiksha\.com\/134805\/ucsi\.gif"]
+www.dainikshiksha.com##[src*="https\:\/\/files\.dainikshiksha\.com\/155841\/admission-open-\(300X250\)-07-08-25\.gif"]
+www.dainikshiksha.com##[src*="https\:\/\/files\.dainikshiksha\.com\/generated\/ads-resized\/131\.png"]
+www.dainikshiksha.com##[src*="https\:\/\/files\.dainikshiksha\.com\/generated\/ads-resized\/133\.png"]
+www.abnews24.com##[href*="https\:\/\/play\.google\.com\/store\/apps\/details"] > .img-responsive
+www.abnews24.com##[src*="ads\/bkash5-10-23\.jpg"]
+www.abnews24.com##.col-sm-12.col-lg-12.col-12.d-sm-block.d-lg-block.text-center > .img-fluid
+www.abnews24.com##[href*="https\:\/\/www\.enagroup\.net\/"] > .img-responsive
+www.abnews24.com##[href*="http\:\/\/maishagroup\.com\/"] > .img-responsive
+www.abnews24.com##[href*="http\:\/\/www\.ificbank\.com\.bd\/"] > .img-responsive
+www.abnews24.com##[href*="http\:\/\/unimedunihealth\.com\/"] > .img-responsive
+www.abnews24.com##[href*="http\:\/\/www\.radiant\.com\.bd\/"] > .img-responsive
+www.abnews24.com##div.row:nth-of-type(10) > div.col-sm-4.col-12.d-sm-block:nth-of-type(3) > .img-responsive
+www.abnews24.com##div.row:nth-of-type(13) > div.col-sm-6.col-12.d-sm-block:nth-of-type(1) > .img-responsive
+www.abnews24.com##[href*="http\:\/\/www\.biomed\.com\.bd\/"] > .img-responsive
+www.abnews24.com##[href*="http\:\/\/www\.evincegroup\.com\/"] > .img-responsive
+www.abnews24.com##div.row:nth-of-type(16) > div.col-sm-4.col-12.d-sm-block:nth-of-type(2) > a > .img-responsive
+www.abnews24.com##div.row:nth-of-type(16) > div.col-sm-4.col-12.d-sm-block:nth-of-type(3) > a > .img-responsive
+www.abnews24.com##div.row:nth-of-type(19) > div.col-sm-4.col-12.d-sm-block:nth-of-type(1) > a > .img-responsive
+www.abnews24.com##[href*="https\:\/\/plus\.google\.com\/102432827702395443277\/about"] > .img-responsive
+www.abnews24.com##[href*="http\:\/\/generalpharma\.com\/"] > .img-responsive
+www.abnews24.com##[href*="http\:\/\/www\.hameemgroup\.net\/"] > .img-responsive
+www.jagobangla.com##.container.marginB20.marginT-10 > .marginCenter > .text-center.title1_6.marginB5
+www.jagobangla.com##div.container.marginT30:nth-of-type(3) > .marginCenter > .text-center.title1_6.marginB5
+www.jagobangla.com##div.container.marginT30:nth-of-type(7) > .marginCenter > .text-center.title1_6.marginB5
+somoynews.com.bd##[src*="https\:\/\/somoytv\.sgp1\.cdn\.digitaloceanspaces\.com\/media\/common\/ads\/desktop\/folders\/sandalina-970x90-20261119-153129\/index\.html"]
+somoynews.com.bd##[src*="https\:\/\/somoytv\.sgp1\.cdn\.digitaloceanspaces\.com\/media\/common\/ads\/desktop\/folders\/bactrol-970x90-20261119-154426\/index\.html"]
+somoynews.com.bd##.d-block.mx-auto.img-fluid
+www.channelionline.com##.Header_headerAdSection__H1evk
+www.channelionline.com##[src*="https\:\/\/media\.channelionline\.com\/2026\/08\/Portal-Banner300x250\.webp\?w\=600"]
+www.channelionline.com##aside.AdSlot_slot__gJk7V:nth-of-type(4) > .AdSlot_inner__G8hNa > div:nth-of-type(1) > div:nth-of-type(1) > div > [href*="https\:\/\/www\.youtube\.com\/playlist"] > [src*="https\:\/\/media\.channelionline\.com\/2026\/11\/spelling-star\.jpeg\?w\=600"]
+www.channelionline.com##.desktop-img
+www.channelionline.com##[src*="https\:\/\/media\.channelionline\.com\/2023\/03\/green-View-Add\.webp\?w\=1200"]
+www.channelionline.com##[src*="https\:\/\/media\.channelionline\.com\/2026\/10\/nagad970x90\.png"]
+www.atnbangla.tv##.hidden.lg\:block.w-full.lg\:w-\[40\%\].h-auto.min-h-\[250px.p-2\.5.border.border-\[\#D9D9D9\].rounded-md > div:nth-of-type(1) > .w-full.rounded-md > a:nth-of-type(2) > .w-full.h-\[140px\].object-contain
+www.atnbangla.tv##main > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > .container.mx-auto.mt-2\.5 > .mx-auto
+www.atnbangla.tv##main > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > .container.mx-auto.mt-2\.5 > .mx-auto
+www.atnbangla.tv##.hidden.lg\:block.col-span-1.lg\:col-span-2.mt-\[42px\].border.p-2\.5 > div:nth-of-type(1) > .w-full.rounded-md > a:nth-of-type(1) > .w-full.h-\[210px\].object-contain
+www.atnbangla.tv##main > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > .container.mx-auto.mt-2\.5 > .mx-auto
+www.atnbangla.tv##.hidden.lg\:block.col-span-1.lg\:col-span-2.mt-\[42px\].border.p-2\.5 > div:nth-of-type(1) > .w-full.rounded-md > a:nth-of-type(2) > .w-full.h-\[210px\].object-contain
+www.channel24bd.tv##[href*="https\:\/\/nagad\.com\.bd\/bn"] > .img-fluid.img100
+www.ekushey-tv.com##[href*="http\:\/\/www\.fsiblbd\.com\/"] > .img-responsive.img100
+www.boishakhionline.com##.img-fluid.w-100
+www.desh.tv##[src*="\/templates\/desh-web\/images\/GPI_970_90\.png"]
+www.news24bd.tv##.sticky-ad-down.border-0
+ekhon.tv##[src*="\/homepage-sticky-add\/nagad-nonstop-mobile-320x50\.jpeg"]
+ekhon.tv##.viewsense-banner-canvas
+ekhon.tv##responsive-viewsense-banner
+www.w3newspapers.com###w3n-wide
+www.anandabazar.com##div.ad970x250.adbox:nth-of-type(3)
+www.anandabazar.com##.container.mt-24 > .ad970x250.adbox.mt-32
+www.aajkaal.in##.w-100.my-4.below_navbar > .w-100.text-center.p-2.advertisement.overflow-hidden
+www.aajkaal.in##.w-100.mb-3.align-self-end.d-lg-block.d-none > .w-100.text-center.p-2.advertisement.overflow-hidden
+www.aajkaal.in##.w-100.h-auto.d-flex.justify-content-lg-between.justify-content-center.align-items-lg-stretch.align-items-start.flex-wrap.my-lg-0.my-3.mt-sm-0.rhs
+www.aajkaal.in##.col-12.col-sm-3.col-lg-3.d-flex.flex-wrap.justify-content-between.my-lg-0.my-3.mt-sm-0.rhs > .w-100.text-center.p-2.advertisement.overflow-hidden
+www.aajkaal.in##.col-12.col-sm-3.sub-category__right-side.mt-lg-0.mt-3.d-flex.flex-wrap.justify-content-between > div.w-100.text-center.p-2.advertisement.overflow-hidden:nth-of-type(1)
+www.aajkaal.in##div.w-100.text-center.p-2.advertisement.overflow-hidden:nth-of-type(6)
+www.aajkaal.in##.col-12.col-sm-3.col-lg-3.col-xl-3.col-xxl-3.mt-lg-0.mt-2.sub-category__right-side.aligm-items-center.d-flex.flex-column.justify-content-between > .w-100.text-center.p-2.advertisement.overflow-hidden
