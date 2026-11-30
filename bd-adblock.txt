@@ -206,3 +206,6 @@ bonikbarta.com###today-left1 > .relative.max-h-full > .h-full > .object-center.s
 bonikbarta.com##.print\:hidden.p-2.absolute.top-0.right-0.z-50.bg-bb-text.text-\[14px\].leading-\[14px\]
 bonikbarta.com##[src*="https\:\/\/static\.bonikbarta\.com\/original_images\/590X70\.jpg"]
 bonikbarta.com##.m-0.p-0.bg-black\/50.w-dvw.h-dvh.fixed
+www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100 > div:nth-of-type(1)
+www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100
+www.banglatribune.com##.walton-image.imgdisplayfix
