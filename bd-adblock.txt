@@ -206,10 +206,18 @@ bonikbarta.com###today-left1 > .relative.max-h-full > .h-full > .object-center.s
 bonikbarta.com##.print\:hidden.p-2.absolute.top-0.right-0.z-50.bg-bb-text.text-\[14px\].leading-\[14px\]
 bonikbarta.com##[src*="https\:\/\/static\.bonikbarta\.com\/original_images\/590X70\.jpg"]
 bonikbarta.com##.m-0.p-0.bg-black\/50.w-dvw.h-dvh.fixed
-www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100 > div:nth-of-type(1)
-www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100
 www.banglatribune.com##.walton-image.imgdisplayfix
 www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100 > div:nth-of-type(1)
 www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100
-www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100 > div:nth-of-type(1)
-www.banglatribune.com##.aligncenter.topLeaderBoardAdInner.pb10.pt10.h90m100
+bonikbarta.com##[src*="https\:\/\/static\.bonikbarta\.com\/original_images\/pubaliBankCreditCard-590X70_e\.gif"]
+bonikbarta.com###pin1-right1-01 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+bonikbarta.com###pin1-mainBottom-01 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+bonikbarta.com###today-left1 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+bonikbarta.com###home-interstitial > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+bonikbarta.com##.print\:hidden.p-2.absolute.top-0.right-0.z-50.bg-bb-text.text-\[14px\].leading-\[14px\]
+bonikbarta.com##[src*="https\:\/\/static\.bonikbarta\.com\/original_images\/590X70\.jpg"]
+bonikbarta.com##.m-0.p-0.bg-black\/50.w-dvw.h-dvh.fixed
+bonikbarta.com###article-interstitial-1 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+bonikbarta.com###article-sidebar4-001 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+bonikbarta.com###article-middle1-01
+bonikbarta.com###article-middle2-01
