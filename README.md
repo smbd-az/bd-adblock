@@ -10,6 +10,7 @@ A human-curated adblock filter list targeting persistent first-party and regiona
    ```text
    https://raw.githubusercontent.com/smbd-az/bd-adblock/main/bd-adblock.txt
 
+   
 ## What I do extra in Brave Browser
 
 1. Visit and copy all texts from this webpage:
@@ -17,6 +18,10 @@ A human-curated adblock filter list targeting persistent first-party and regiona
 2. Open Brave browser and navigate to `brave://settings/shields/filters`.
 3. Scroll to **Content filters** > Then to > **Create custom filters**.
 4. Paste these texts into the input field and save.
+
+⠀
+⠀
+⠀
 
 >
 > Please let me know if you experience any issues.
