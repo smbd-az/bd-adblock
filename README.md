@@ -1,6 +1,6 @@
 # Bangladesh Adblock List (`bd-adblock`)
 
-A human-curated adblock filter list targeting persistent first-party and regional ads on Bangladeshi and Bangla language websites that bypass standard DNS blocking and default shield lists. For Brave browser. (In plain words: It tries to block ads which ads cannot be blocked by Brave shield and NextDNS still now)
+A human-curated adblock filter list targeting persistent first-party and regional ads on Bangladeshi and Bangla language websites that bypass standard DNS blocking and default shield lists. It's for Brave Browser. (In plain words: It tries to block ads which cannot be blocked by Brave browser shield or NextDNS still now). (I have used "hide elements" which can vary working in other devices, or/and, can stop working if these websites change their site layout. It's really a personal adblock hobby list. Not a professional or highly technical one.) Thanks for visiting! 
 
 ⠀
 ## In Brave Browser
