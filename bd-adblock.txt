@@ -221,3 +221,7 @@ bonikbarta.com###article-interstitial-1 > .relative.max-h-full > .h-full > .obje
 bonikbarta.com###article-sidebar4-001 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
 bonikbarta.com###article-middle1-01
 bonikbarta.com###article-middle2-01
+www.dailywaadaa.com###widget-1795324354250
+www.dailywaadaa.com##.home-page > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)
+www.dailywaadaa.com###widget-1795967888892
+www.dailywaadaa.com##.home-page > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3)
