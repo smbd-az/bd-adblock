@@ -198,3 +198,11 @@ www.aajkaal.in##.col-12.col-sm-3.col-lg-3.d-flex.flex-wrap.justify-content-betwe
 www.aajkaal.in##.col-12.col-sm-3.sub-category__right-side.mt-lg-0.mt-3.d-flex.flex-wrap.justify-content-between > div.w-100.text-center.p-2.advertisement.overflow-hidden:nth-of-type(1)
 www.aajkaal.in##div.w-100.text-center.p-2.advertisement.overflow-hidden:nth-of-type(6)
 www.aajkaal.in##.col-12.col-sm-3.col-lg-3.col-xl-3.col-xxl-3.mt-lg-0.mt-2.sub-category__right-side.aligm-items-center.d-flex.flex-column.justify-content-between > .w-100.text-center.p-2.advertisement.overflow-hidden
+bonikbarta.com##[src*="https\:\/\/static\.bonikbarta\.com\/original_images\/pubaliBankCreditCard-590X70_e\.gif"]
+bonikbarta.com###pin1-right1-01 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+bonikbarta.com###pin1-mainBottom-01 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+bonikbarta.com###home-interstitial > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+bonikbarta.com###today-left1 > .relative.max-h-full > .h-full > .object-center.size-auto.object-contain
+bonikbarta.com##.print\:hidden.p-2.absolute.top-0.right-0.z-50.bg-bb-text.text-\[14px\].leading-\[14px\]
+bonikbarta.com##[src*="https\:\/\/static\.bonikbarta\.com\/original_images\/590X70\.jpg"]
+bonikbarta.com##.m-0.p-0.bg-black\/50.w-dvw.h-dvh.fixed
